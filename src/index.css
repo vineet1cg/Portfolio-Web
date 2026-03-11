@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+@font-face {
+  font-family: 'JetBrainsMono Nerd Font';
+  src: url('https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@master/patched-fonts/JetBrainsMono/Ligatures/Regular/JetBrainsMonoNerdFont-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root, [data-theme="mocha"] {
+  --ctp-base: 30 30 46;
+  --ctp-crust: 17 17 27;
+  --ctp-text: 205 214 244;
+  --ctp-subtext0: 166 173 200;
+  --ctp-surface0: 49 50 68;
+  --ctp-surface1: 69 71 90;
+  --ctp-surface2: 88 91 112;
+  --ctp-peach: 250 179 135;
+  --ctp-blue: 137 180 250;
+  --ctp-green: 166 227 161;
+  --ctp-yellow: 249 226 175;
+  --ctp-red: 243 139 168;
+  --ctp-mauve: 203 166 247;
+  --ctp-lavender: 180 190 254;
+  --ctp-sky: 137 220 235;
+  --ctp-purple: 203 166 247;
+}
+
+[data-theme="latte"] {
+  --ctp-base: 239 241 245;
+  --ctp-crust: 220 224 232;
+  --ctp-text: 76 79 105;
+  --ctp-subtext0: 108 111 133;
+  --ctp-surface0: 230 233 239;
+  --ctp-surface1: 188 192 204;
+  --ctp-surface2: 172 176 190;
+  --ctp-peach: 254 100 11;
+  --ctp-blue: 30 102 245;
+  --ctp-green: 64 160 43;
+  --ctp-yellow: 223 142 29;
+  --ctp-red: 210 15 57;
+  --ctp-mauve: 136 57 239;
+  --ctp-lavender: 114 135 253;
+  --ctp-sky: 4 165 229;
+  --ctp-purple: 136 57 239;
+}
+
+[data-theme="frappe"] {
+  --ctp-base: 48 52 70;
+  --ctp-crust: 35 38 52;
+  --ctp-text: 198 208 245;
+  --ctp-subtext0: 165 173 206;
+  --ctp-surface0: 65 69 89;
+  --ctp-surface1: 81 87 109;
+  --ctp-surface2: 98 104 128;
+  --ctp-peach: 239 159 118;
+  --ctp-blue: 140 170 238;
+  --ctp-green: 166 209 137;
+  --ctp-yellow: 229 200 144;
+  --ctp-red: 231 130 132;
+  --ctp-mauve: 202 158 230;
+  --ctp-lavender: 186 187 241;
+  --ctp-sky: 153 209 219;
+  --ctp-purple: 202 158 230;
+}
+
+[data-theme="macchiato"] {
+  --ctp-base: 36 39 58;
+  --ctp-crust: 24 24 37;
+  --ctp-text: 202 211 245;
+  --ctp-subtext0: 165 173 203;
+  --ctp-surface0: 54 58 79;
+  --ctp-surface1: 73 77 100;
+  --ctp-surface2: 91 96 120;
+  --ctp-peach: 245 169 127;
+  --ctp-blue: 138 173 244;
+  --ctp-green: 166 218 149;
+  --ctp-yellow: 238 212 159;
+  --ctp-red: 237 135 150;
+  --ctp-mauve: 198 160 246;
+  --ctp-lavender: 183 189 248;
+  --ctp-sky: 145 215 227;
+  --ctp-purple: 198 160 246;
+}
+
+@layer base {
+  body {
+    @apply bg-ctp-base text-ctp-text font-mono antialiased min-h-screen selection:bg-ctp-peach selection:text-ctp-base;
+  }
+}
