@@ -2,7 +2,6 @@
 
 Welcome to my personal portfolio! This is a modern, high-performance web experience built with **React**, **Vite**, and **Tailwind CSS**, featuring a clean **macOS-inspired glassmorphism** aesthetic and the **Catppuccin** color palette.
 
-![Portfolio Preview](https://ui-avatars.com/api/?name=Vineet+Prajapati&background=fe640b&color=fff&size=512)
 
 ## ✨ Key Features
 
