@@ -10,8 +10,8 @@ const About = () => {
                 {/* Avatar */}
                 <div className="md:col-span-4 h-96 bg-ctp-crust rounded-xl overflow-hidden border-2 border-ctp-surface0 shadow-lg relative group">
                     <img 
-                        src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=600&auto=format&fit=crop" 
-                        alt="Profile Placeholder" 
+                        src="/profile.png" 
+                        alt="Profile Picture" 
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 filter grayscale group-hover:grayscale-0"
                     />
                 </div>

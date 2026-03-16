@@ -116,7 +116,7 @@ const Home = () => {
                 <WidgetCard className="flex flex-col items-center justify-center p-0 overflow-hidden relative min-h-[250px] group">
                     <div className="absolute inset-0 bg-gradient-to-br from-ctp-peach/20 to-transparent z-0 group-hover:scale-105 transition-transform duration-500"></div>
                     <div className="w-36 h-36 rounded-full overflow-hidden border-4 border-ctp-crust z-10 shadow-xl group-hover:shadow-ctp-peach/20 transition-all duration-500">
-                        <img src="https://ui-avatars.com/api/?name=Vineet&background=fe640b&color=fff&size=200" alt="Profile" className="w-full h-full object-cover" />
+                        <img src="/profile.png" alt="Profile Picture" className="w-full h-full object-cover" />
                     </div>
                 </WidgetCard>
             </section>
