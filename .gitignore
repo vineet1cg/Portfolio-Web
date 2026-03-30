@@ -10,7 +10,8 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
-*.local
+*.local 
+check.txt
 
 # Editor directories and files
 .vscode/*
